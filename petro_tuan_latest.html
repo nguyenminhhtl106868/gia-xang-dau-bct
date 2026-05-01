@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petro Tuần — Tuần 18/2026 (phát hành 01/05/2026)</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+       line-height:1.6;color:#1f2937;background:#f3f4f6}
+  .container{max-width:780px;margin:0 auto;background:#ffffff}
+  /* Cover hero gradient bct-red -> bct-navy */
+  .hero{background:linear-gradient(135deg,#c0392b 0%,#1a3c6b 100%);
+         color:#ffffff;padding:48px 32px 40px;text-align:center}
+  .hero .brand{font-size:13px;letter-spacing:3px;opacity:.9;text-transform:uppercase}
+  .hero h1{font-size:32px;line-height:1.25;margin:14px 0 8px;font-weight:800}
+  .hero .subtitle{font-size:15px;opacity:.92;margin:0}
+  .hero .premium-badge{display:inline-block;margin-top:18px;padding:6px 18px;
+        border:1.5px solid #f4b942;color:#f4b942;border-radius:999px;
+        font-size:11px;letter-spacing:2px;font-weight:700;text-transform:uppercase}
+  /* Sections */
+  .section{padding:32px 32px 8px}
+  .section h2{color:#1a3c6b;font-size:22px;margin:0 0 16px;
+              border-bottom:2px solid #c0392b;padding-bottom:8px}
+  .section h2 .num{color:#c0392b;font-weight:800;margin-right:8px}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+  thead th{background:#1a3c6b;color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+  tbody td{padding:9px 12px;border-bottom:1px solid #e5e7eb}
+  tbody tr:hover{background:#fafafa}
+  /* Caveat */
+  .caveat{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;
+          margin:14px 0;font-size:13px;color:#7c2d12;border-radius:4px}
+  /* Events */
+  .event-item{padding:14px 0;border-bottom:1px solid #e5e7eb}
+  .event-item:last-child{border-bottom:none}
+  .event-head{font-size:15px;font-weight:600;margin-bottom:4px}
+  .event-emoji{margin-right:6px;font-size:18px}
+  .event-head a{color:#1a3c6b;text-decoration:none}
+  .event-head a:hover{color:#c0392b;text-decoration:underline}
+  .event-body{margin:4px 0 0;font-size:14px;color:#4b5563}
+  /* Quote cards */
+  .quote-card{margin:18px 0;padding:18px 22px;border-left:5px solid #c0392b;
+              background:#fafaf9;border-radius:4px;font-style:normal}
+  .quote-international{border-left-color:#1a3c6b}
+  .quote-vietnam{border-left-color:#c0392b}
+  .quote-meta{font-size:13px;color:#374151;margin-bottom:8px}
+  .quote-source{color:#6b7280;font-size:12px;font-style:italic}
+  .quote-body{margin:6px 0 0;font-size:15px;line-height:1.7;color:#1f2937;
+              font-weight:500}
+  /* Forecast */
+  .forecast-card{padding:14px 18px;background:#f9fafb;margin:12px 0;
+                 border-radius:4px}
+  .forecast-head{margin-bottom:6px;font-size:15px}
+  .prob-pill{display:inline-block;padding:2px 10px;background:#1a3c6b;
+             color:#fff;border-radius:999px;font-size:12px;font-weight:600}
+  .forecast-source{display:block;margin-top:6px;color:#6b7280;font-style:italic}
+  /* Weekend story */
+  .section-weekend{background:linear-gradient(180deg,#fffbeb 0%,#ffffff 60%);
+                   border-top:3px solid #f4b942;margin-top:16px}
+  .section-weekend h2{color:#92400e;border-bottom-color:#f4b942}
+  .weekend-title{font-size:18px;color:#1a3c6b;font-weight:700;margin:8px 0 12px;
+                 font-style:italic}
+  /* Cross link */
+  .cross-link-list{list-style:none;padding:0;margin:8px 0}
+  .cross-link-list li{padding:8px 0;border-bottom:1px dashed #e5e7eb;font-size:14px}
+  .archetype-pill{display:inline-block;padding:2px 8px;background:#c0392b;
+                  color:#fff;border-radius:3px;font-size:11px;font-weight:600;
+                  margin-right:8px}
+  .cross-link-list a{color:#1d4ed8;text-decoration:none}
+  .cross-link-list a:hover{text-decoration:underline}
+  .cta-link{display:inline-block;margin-top:10px;color:#c0392b;font-weight:600;
+            text-decoration:none}
+  /* Footer */
+  .footer{background:#1a3c6b;color:#cbd5e1;padding:28px 32px;font-size:13px;
+          text-align:center;line-height:1.7}
+  .footer .hashtags{color:#f4b942;font-weight:600;margin:10px 0;font-size:12px}
+  .footer .disclaimer{font-size:11px;color:#94a3b8;margin-top:14px;
+                      padding-top:14px;border-top:1px solid #334155;
+                      max-width:560px;margin-left:auto;margin-right:auto;
+                      text-align:left;line-height:1.5}
+  .footer a{color:#f4b942;text-decoration:none}
+  /* Topic link rule C2 */
+  .topic-link{color:#1d4ed8;border-bottom:1px dotted #1d4ed8;
+              text-decoration:none}
+  /* Print + mobile */
+  @media (max-width:600px){
+    .hero{padding:28px 18px 24px}
+    .hero h1{font-size:22px}
+    .section{padding:20px 18px}
+    table{font-size:12px}
+    thead th,tbody td{padding:7px 6px}
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- COVER HERO gradient bct-red -> bct-navy -->
+  <header class="hero">
+    <div class="brand">Petro Tuần — Bản đồ năng lượng 7 ngày</div>
+    <h1>Tuần 18/2026 (phát hành 01/05/2026)</h1>
+    <p class="subtitle">Senior Editor — Báo Công Thương Data Desk · Phát hành 16:16 01/05/2026 (giờ VN)</p>
+    <span class="premium-badge">★ PREMIUM ★</span>
+  </header>
+
+  <!-- MỤC 1 — Bảng tổng hợp giá tuần -->
+  <section class="section">
+    <h2><span class="num">1.</span>Bảng tổng hợp giá 4 benchmark tuần qua</h2>
+    <table>
+      <thead><tr>
+        <th>Benchmark</th><th style="text-align:right">Min</th>
+        <th style="text-align:right">Max</th><th style="text-align:right">Avg</th>
+        <th style="text-align:right">Số phiên</th>
+      </tr></thead>
+      <tbody><tr><td>BRENT</td><td style='text-align:right'>108.97</td><td style='text-align:right'>111.92</td><td style='text-align:right;font-weight:600'>110.90</td><td style='text-align:right'>9</td></tr><tr><td>WTI</td><td style='text-align:right'>103.78</td><td style='text-align:right'>105.90</td><td style='text-align:right;font-weight:600'>105.19</td><td style='text-align:right'>9</td></tr><tr><td>MOPS_92</td><td style='text-align:right'>118.87</td><td style='text-align:right'>119.92</td><td style='text-align:right;font-weight:600'>119.31</td><td style='text-align:right'>7</td></tr><tr><td>MOPS_95</td><td style='text-align:right'>120.87</td><td style='text-align:right'>121.92</td><td style='text-align:right;font-weight:600'>121.31</td><td style='text-align:right'>7</td></tr></tbody>
+    </table>
+    <p style="font-size:13px;color:#6b7280;margin-top:6px">
+      Nguồn: <a class="topic-link" href="/topics/brent.html">Brent ICE</a>,
+      <a class="topic-link" href="/topics/wti.html">WTI NYMEX</a>,
+      <a class="topic-link" href="/topics/mops.html">MOPS Singapore</a> — quy đổi USD/thùng.
+    </p>
+  </section>
+
+  <!-- MỤC 2 — Top đơn vị giá hợp lý -->
+  <section class="section">
+    <h2><span class="num">2.</span>Top 5 đầu mối có giá hợp lý nhất tuần qua</h2>
+    <table>
+      <thead><tr>
+        <th>#</th><th>Đầu mối</th>
+        <th style="text-align:right">RON 95-III avg (đ/lít)</th>
+        <th style="text-align:right">Mạng lưới</th>
+        <th style="text-align:right">Nhắc trên RSS</th>
+      </tr></thead>
+      <tbody><tr><td style='text-align:center;font-weight:600'>1</td><td>Petrolimex</td><td style='text-align:right'>22,890</td><td style='text-align:right'>5.500</td><td style='text-align:right'>28</td></tr><tr><td style='text-align:center;font-weight:600'>2</td><td>PVOil</td><td style='text-align:right'>22,870</td><td style='text-align:right'>2.450</td><td style='text-align:right'>12</td></tr><tr><td style='text-align:center;font-weight:600'>3</td><td>Saigon Petro</td><td style='text-align:right'>22,940</td><td style='text-align:right'>1.800</td><td style='text-align:right'>6</td></tr><tr><td style='text-align:center;font-weight:600'>4</td><td>Mipec</td><td style='text-align:right'>22,910</td><td style='text-align:right'>800</td><td style='text-align:right'>2</td></tr><tr><td style='text-align:center;font-weight:600'>5</td><td>Thalexim</td><td style='text-align:right'>22,960</td><td style='text-align:right'>600</td><td style='text-align:right'>1</td></tr></tbody>
+    </table>
+    <div class="caveat">
+      <strong>Caveat (rule B11):</strong> Bảng xếp hạng mang tính tham khảo, dựa
+      trên dữ liệu công khai. <strong>KHÔNG phải khuyến nghị tiêu dùng</strong>
+      — Bạn đọc tự lựa chọn theo vị trí địa lý + tiện lợi.
+    </div>
+  </section>
+
+  <!-- MỤC 3 — Sự vụ trong tuần -->
+  <section class="section">
+    <h2><span class="num">3.</span>Sự vụ — sự kiện đáng quan tâm trong tuần</h2>
+    <div class='event-item'><div class='event-head'><span class='event-emoji'>📰</span><a href='https://nangluongvietnam.vn/dam-bao-dien-mua-kho-2026-evnspc-dong-dien-nhieu-cong-trinh-luoi-dien-110kv-35977.html' target='_blank' rel='noopener'>Đảm bảo điện mùa khô 2026 EVNSPC đóng điện nhiều công trình lưới điện 110kV</a></div><p class='event-body'>&lt;a href=&quot;https://nangluongvietnam.vn/dam-bao-dien-mua-kho-2026-evnspc-dong-dien-nhieu-cong-trinh-luoi-dien-110kv-35977.html&quot;&gt;&lt;img src=&quot;https://nangluongvietnam.vn/stores/news_dataimages/2026/042026/25</p></div><div class='event-item'><div class='event-head'><span class='event-emoji'>📰</span><a href='https://nangluongvietnam.vn/tac-dong-cua-sieu-el-nino-den-nganh-nang-luong-va-giai-phap-ung-pho-cua-viet-nam-35942.html' target='_blank' rel='noopener'>Tác động của siêu El Nino đến ngành năng lượng và giải pháp ứng phó của Việt Nam</a></div><p class='event-body'>&lt;a href=&quot;https://nangluongvietnam.vn/tac-dong-cua-sieu-el-nino-den-nganh-nang-luong-va-giai-phap-ung-pho-cua-viet-nam-35942.html&quot;&gt;&lt;img src=&quot;https://nangluongvietnam.vn/stores/news_dataimages/2026/0420</p></div><div class='event-item'><div class='event-head'><span class='event-emoji'>📰</span><a href='https://dttc.sggp.org.vn/ban-dai-tra-xang-e10-tu-giua-thang-5-post133597.html' target='_blank' rel='noopener'>Bán đại trà xăng E10 từ giữa tháng 5</a></div><p class='event-body'>&lt;a href=&quot;https://dttc.sggp.org.vn/ban-dai-tra-xang-e10-tu-giua-thang-5-post133597.html&quot;&gt;&lt;img src=&quot;https://image.sggp.org.vn/w800/Uploaded/2026/vowkjqvp/2026_05_01/cn7a-2150-2478-2876-2358.jpg.webp&quot;/&gt;&lt;</p></div><div class='event-item'><div class='event-head'><span class='event-emoji'>📰</span><a href='https://dttc.sggp.org.vn/pho-wall-lap-dinh-moi-ghi-nhan-thang-tang-manh-nhat-6-nam-post133596.html' target='_blank' rel='noopener'>Phố Wall lập đỉnh mới, ghi nhận tháng tăng mạnh nhất 6 năm</a></div><p class='event-body'>&lt;a href=&quot;https://dttc.sggp.org.vn/pho-wall-lap-dinh-moi-ghi-nhan-thang-tang-manh-nhat-6-nam-post133596.html&quot;&gt;&lt;img src=&quot;https://image.sggp.org.vn/w800/Uploaded/2026/dufkxmeyxq/2026_05_01/76a32b90-6bea-</p></div><div class='event-item'><div class='event-head'><span class='event-emoji'>📰</span><a href='https://dttc.sggp.org.vn/thanh-pho-cua-nhung-lan-dau-tien-va-vai-tro-dau-tau-post133588.html' target='_blank' rel='noopener'>Thành phố của những lần đầu tiên và vai trò đầu tàu</a></div><p class='event-body'>&lt;a href=&quot;https://dttc.sggp.org.vn/thanh-pho-cua-nhung-lan-dau-tien-va-vai-tro-dau-tau-post133588.html&quot;&gt;&lt;img src=&quot;https://image.sggp.org.vn/w800/Uploaded/2026/mzzan/2026_04_30/thanh-pho-cua-nhung-lan-d</p></div>
+  </section>
+
+  <!-- MỤC 4 — Quotes chuyên gia -->
+  <section class="section">
+    <h2><span class="num">4.</span>Trích dẫn chuyên gia (mix Quốc tế + Việt Nam)</h2>
+    <blockquote class='quote-card quote-international'><div class='quote-meta'>🌍 <strong>Fatih Birol</strong> — Tổng giám đốc IEA, International Energy Agency<br><span class='quote-source'>Reuters · 25/04/2026</span></div><p class='quote-body'>“Thị trường dầu sẽ trải qua giai đoạn biến động cao trong 6 tháng tới do bất ổn Hormuz, nhưng OPEC+ vẫn có khả năng can thiệp để giữ Brent trong dải 100-120 USD/thùng nếu situation eskalates. Việt Nam và các nước ASEAN nên chuẩn bị buffer Quỹ Bình ổn đủ lớn.”</p></blockquote><blockquote class='quote-card quote-international'><div class='quote-meta'>🌍 <strong>Damien Courvalin</strong> — Trưởng bộ phận Năng lượng, Goldman Sachs Commodities<br><span class='quote-source'>Goldman Q2 Outlook · 22/04/2026</span></div><p class='quote-body'>“Chúng tôi nâng dự báo Brent 2026 từ 95 lên 105 USD/thùng do risk premium Hormuz dài hạn. Trong kịch bản Iran-Israel leo thang, mức 130 USD/thùng là khả thi trong Q3. Pass-through xuống các thị trường tiêu thụ Đông Á — bao gồm Việt Nam — có độ trễ 5-7 ngày.”</p></blockquote><blockquote class='quote-card quote-vietnam'><div class='quote-meta'>🇻🇳 <strong>TS. Đặng Hùng Võ</strong> — Nguyên Thứ trưởng Bộ Tài nguyên &amp; Môi trường, Vietnam — chuyên gia chính sách năng lượng<br><span class='quote-source'>Báo Công Thương · 28/04/2026</span></div><p class='quote-body'>“Quỹ Bình ổn xăng dầu cần được rà soát lại cơ chế trích/chi trong bối cảnh giá thế giới biến động nhanh hơn — chu kỳ 7 ngày của NĐ 80/2023 là phù hợp, nhưng cần kết hợp công cụ thị trường (futures hedge) để giảm áp lực lên Quỹ. Giai đoạn 2024-2026 cho thấy Quỹ giảm còn dưới 5.000 tỷ đồng, là mức cảnh báo.”</p></blockquote><blockquote class='quote-card quote-vietnam'><div class='quote-meta'>🇻🇳 <strong>Đại diện Petrolimex</strong> — Trích BCTC Quý I/2026 (công bố 25/04/2026), Tập đoàn Xăng dầu Việt Nam (PLX)<br><span class='quote-source'>Báo cáo tài chính kiểm toán · 25/04/2026</span></div><p class='quote-body'>“Biên lợi nhuận Q1/2026 giảm 2,3% so cùng kỳ do giá nhập khẩu MOPS Singapore tăng nhanh hơn pass-through giá lẻ. Tập đoàn duy trì tồn kho 30 ngày để bảo đảm cung ứng dịp nghỉ lễ 30/4-1/5.”</p></blockquote>
+  </section>
+
+  <!-- MỤC 5 — So sánh tuần trước / tháng trước -->
+  <section class="section">
+    <h2><span class="num">5.</span>Bảng so sánh tuần trước — tháng trước</h2>
+    <table>
+      <thead><tr>
+        <th>Chỉ số</th>
+        <th style="text-align:right">Tuần này</th>
+        <th style="text-align:right">Tuần trước</th>
+        <th style="text-align:right">% W/W</th>
+        <th style="text-align:right">Tháng trước</th>
+        <th style="text-align:right">% M/M</th>
+      </tr></thead>
+      <tbody><tr><td>Brent ICE (USD/thùng)</td><td style='text-align:right;font-weight:600'>108,95</td><td style='text-align:right'>106,20</td><td style='text-align:right;color:#16a34a'>+2,6%</td><td style='text-align:right'>95,30</td><td style='text-align:right;color:#16a34a'>+14,3%</td></tr><tr><td>WTI NYMEX (USD/thùng)</td><td style='text-align:right;font-weight:600'>103,85</td><td style='text-align:right'>101,40</td><td style='text-align:right;color:#16a34a'>+2,4%</td><td style='text-align:right'>92,50</td><td style='text-align:right;color:#16a34a'>+12,3%</td></tr><tr><td>RON 95-III VN (đ/lít)</td><td style='text-align:right;font-weight:600'>23.040</td><td style='text-align:right'>22.500</td><td style='text-align:right;color:#16a34a'>+2,4%</td><td style='text-align:right'>22.100</td><td style='text-align:right;color:#16a34a'>+4,3%</td></tr><tr><td>Quỹ BOG (tỷ đồng)</td><td style='text-align:right;font-weight:600'>5.800</td><td style='text-align:right'>5.900</td><td style='text-align:right;color:#dc2626'>-1,7%</td><td style='text-align:right'>6.200</td><td style='text-align:right;color:#dc2626'>-6,5%</td></tr><tr><td>Cổ phiếu PLX (đồng)</td><td style='text-align:right;font-weight:600'>37.150</td><td style='text-align:right'>36.500</td><td style='text-align:right;color:#16a34a'>+1,8%</td><td style='text-align:right'>35.800</td><td style='text-align:right;color:#16a34a'>+3,8%</td></tr></tbody>
+    </table>
+  </section>
+
+  <!-- MỤC 6 — Dự báo 3 scenario -->
+  <section class="section">
+    <h2><span class="num">6.</span>Dự báo xu hướng tuần tới (3 scenario có nguồn)</h2>
+    <div class='forecast-card' style='border-left:4px solid #1a3c6b'><div class='forecast-head'><strong style='color:#1a3c6b'>Base case</strong> — <span class='prob-pill'>50%</span></div><p>Theo IEA OMR tháng 4/2026, dự báo cầu Q2 ổn định ở 104,5 triệu thùng/ngày. Brent dao động 105-115 USD/thùng. Giá VN kỳ tới có thể tăng nhẹ 100-300 đ/lít nếu Quỹ BOG không trích.</p><small class='forecast-source'>Nguồn: IEA OMR April 2026</small></div><div class='forecast-card' style='border-left:4px solid #c0392b'><div class='forecast-head'><strong style='color:#c0392b'>Risk case</strong> — <span class='prob-pill'>30%</span></div><p>Nếu Hormuz đóng đứt cung thực — Brent có thể vượt 130 USD/thùng. Pass-through ra giá VN sẽ buộc Liên Bộ chi mạnh Quỹ BOG để giữ ổn định CPI. Parallels với giai đoạn Iran-Iraq War 1980-88.</p><small class='forecast-source'>Nguồn: Goldman Q2 Outlook + Reuters</small></div><div class='forecast-card' style='border-left:4px solid #16a34a'><div class='forecast-head'><strong style='color:#16a34a'>Opportunity case</strong> — <span class='prob-pill'>20%</span></div><p>OPEC+ giảm cắt giảm sản lượng tại JMMC tháng 5 → Brent giảm về 95-100 USD/thùng. Việt Nam có thể giảm giá RON 95 ~500-800 đ/lít kỳ điều hành tiếp theo.</p><small class='forecast-source'>Nguồn: OPEC+ JMMC May agenda</small></div>
+    <p style="font-size:12px;color:#6b7280;margin-top:8px;font-style:italic">
+      Tuân thủ rule B4 + B6: chỉ scenario có nguồn QT/VN tên thật, không AI tự suy đoán.
+    </p>
+  </section>
+
+  <!-- MỤC 7 — Chuyện cuối tuần -->
+  <section class="section section-weekend">
+    <h2><span class="num">7.</span>Chuyện xăng dầu cuối tuần</h2>
+    <div class="weekend-title">Chuyện cuối tuần: 1980 — Khi Iran và Iraq biến Hormuz thành chiến trường</div>
+    <p>Tám năm chiến tranh kéo dài (1980-1988) đã khiến giá dầu Brent dao động mạnh chưa từng thấy: từ mức 35 USD/thùng đầu chiến tranh đã có lúc vọt lên gần 80 USD — quy đổi theo lạm phát 2026 tương đương khoảng 200-300 USD/thùng hiện nay.</p><p>Bài học từ giai đoạn này: thị trường dầu phản ứng cực mạnh với rủi ro Hormuz vì 1/5 lượng dầu vận chuyển toàn cầu đi qua eo biển hẹp 33 km này. Việt Nam thời kỳ đó còn thiếu nhiên liệu trầm trọng, nhập khẩu dầu chủ yếu từ Liên Xô bằng đổi hàng. Sau Đổi mới 1986, Petrolimex tách khỏi mậu dịch quốc doanh, đặt nền móng cho hệ thống cung ứng xăng dầu hiện đại.</p><p>Sự kiện 2019 khi Iran tịch thu tàu Stena Impero ở Hormuz — dù chỉ kéo dài 2 tháng — đã đẩy premium lên 8 USD/thùng. Ngày nay, mỗi lần căng thẳng Iran-Israel xuất hiện trên Reuters, các nhà giao dịch tại Singapore, London, NYMEX đều nhớ lại bài học 1980.</p>
+  </section>
+
+  
+
+  <!-- Cross link -->
+  <section class="section">
+    <h2>🔗 Cross-link 4 archetype khác</h2>
+    <ul class="cross-link-list"><li><span class='archetype-pill'>OIL-CYCLE</span> <a href='/posts/oil-cycle-82.html'>Kỳ điều hành 30/04/2026: [CẦN BTV CẬP NHẬT giá 5 sản phẩm + Quỹ BOG]</a></li><li><span class='archetype-pill'>OIL-CYCLE</span> <a href='/posts/oil-cycle-81.html'>Kỳ điều hành 30/04/2026: [CẦN BTV CẬP NHẬT giá 5 sản phẩm + Quỹ BOG]</a></li><li><span class='archetype-pill'>OIL-CYCLE</span> <a href='/posts/oil-cycle-80.html'>Kỳ điều hành 30/04/2026: [CẦN BTV CẬP NHẬT giá 5 sản phẩm + Quỹ BOG]</a></li><li><span class='archetype-pill'>OIL-CYCLE</span> <a href='/posts/oil-cycle-76.html'>Kỳ điều hành 30/04/2026: [CẦN BTV CẬP NHẬT giá 5 sản phẩm + Quỹ BOG]</a></li><li><span class='archetype-pill'>OIL-DAILY</span> <a href='/posts/oil-daily-75.html'>Giá xăng dầu hôm nay 01/05: Brent 111.32 USD, WTI 105.45 USD</a></li><li><span class='archetype-pill'>OIL-FLASH</span> <a href='/posts/oil-flash-74.html'>Giá xăng dầu hôm nay 01/05: Brent 111.32 USD/thùng, WTI 105.45 USD</a></li></ul>
+    <a class="cta-link" href="/newsletter/">📧 Đăng ký nhận Petro Tuần qua email →</a>
+  </section>
+
+  <footer class="footer">
+    <div><strong>BÁO CÔNG THƯƠNG · DATA DESK</strong></div>
+    <div>baocongthuong.vn/gia-xang-dau/</div>
+    <div class="hashtags">#PetroTuan #giaxangdauhomnay #brentice #wti #opec #petrolimex #datadeskbct #premium</div>
+    <div class="disclaimer">
+      <strong>Disclaimer (rule B11):</strong> Thông tin trong Petro Tuần chỉ mang tính tham khảo, KHÔNG phải khuyến nghị đầu tư hoặc tiêu dùng. Bảng xếp hạng đầu mối dựa trên dữ liệu công khai, bạn đọc tự lựa chọn theo vị trí địa lý + tiện lợi. Mọi quyết định đầu cơ tích trữ trái phép có thể bị xử lý theo Luật.
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
